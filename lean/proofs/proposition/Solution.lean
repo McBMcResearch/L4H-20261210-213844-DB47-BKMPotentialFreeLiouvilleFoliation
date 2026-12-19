@@ -1152,7 +1152,7 @@ private lemma db47_not_localProduct_true_pos (b : DB47Level) (hb1 : b.1 = 0) (hb
   rw [db47Coord_disc] at hge0
   linarith
 
-theorem wishpool_target_proof : wishpool_target_prop := by
+theorem wishpool_solution : wishpool_target_prop := by
   refine ⟨?_, ?_, ?_, ?_, ?_⟩
   · refine ⟨db47Coord, fun p => ?_⟩
     refine ⟨rfl, rfl, rfl, rfl, db47Coord_h0 p, db47Coord_f0 p⟩
